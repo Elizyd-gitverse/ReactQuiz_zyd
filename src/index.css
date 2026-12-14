@@ -26,7 +26,7 @@ html {
 }
 
 body {
-  min-height: 100vh;
+  min-height: 100dvh;
   color: var(--color-light);
  background-image: linear-gradient(#000000d9, #000000dc), url("https://static0.srcdn.com/wordpress/wp-content/uploads/2023/12/onepiecewanoending.jpg");
   background-size: cover;
